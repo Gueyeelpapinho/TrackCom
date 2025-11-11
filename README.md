@@ -29,8 +29,38 @@ npm run dev:all     # both
 
  ## Strategic Impact and Future Prospects
 
- The TRACKCOM project goes beyond inventory management; it establishes a foundation of
- digital trust for future space operations.
+ The TRACKCOM project goes beyond inventory management; it establishes a foundation of digital trust for future space operations.
+
+ 
+ ## RFID Integration – Future Development
+To further enhance the physical traceability of ISS components, we plan to integrate RFID (Radio Frequency Identification) technology into TrackCom_v.
+
+### What is RFID?
+RFID allows objects to be identified automatically and wirelessly using radio waves. Each component is tagged with a small chip (RFID tag), which can be read by a scanner without direct contact.
+
+### Why combine RFID with Hedera?
+By linking each RFID scan to a Hedera Consensus Service (HCS) transaction, we ensure that every physical movement or operation is:
+
+•Securely timestamped
+
+•Cryptographically verifiable
+
+•Immutable and auditable
+
+### RFID vs Hedera – Complementary   Roles
+
+While RFID and Hedera serve different purposes, they complement each other perfectly. RFID provides fast, contactless identification of physical components using small embedded chips. These chips store limited data directly on the object, making them ideal for quick scans and local verification. In contrast, Hedera Consensus Service offers a secure and distributed way to log events, with virtually unlimited storage and cryptographic guarantees. By combining RFID's physical tracking with Hedera's digital audit trail, TrackCom_v ensures that every component is both locally identifiable and globally verifiable—creating a robust system for space-grade logistics.
+
+### Vision
+In future versions, TrackCom will:
+
+ •Detect RFID scans in real time
+
+ •Automatically log events to Hedera
+
+ •Provide a unified dashboard for both physical tracking and digital verification
+
+This hybrid architecture will strengthen the reliability of space logistics, from Earth to orbit.
  
  ### Key Benefits for NASA
  • Increased Safety : Reduction of operational risk thanks to an undisputed maintenance
